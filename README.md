@@ -6,7 +6,6 @@ I'm interested in building practical applications using Python, Machine Learning
 
 ## 🚀 About Me
 
-- 🎓 BCA graduate with a specialization in AI & ML.
 - 💻 Interested in Python development, Machine Learning, and Data Science.
 - 🤖 Exploring Generative AI, LLMs, and AI-powered applications.
 - 🛠️ Learning by building and experimenting with real-world projects.
